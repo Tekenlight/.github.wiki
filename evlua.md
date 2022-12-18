@@ -1,5 +1,3 @@
-# evlua
-
 Designed to be an open source, cross platform lua runtime environment for construction of scalable web applications
 
 #### Goals
