@@ -50,12 +50,12 @@ XSD schema processor for lua, the library has the following capabilities
   Any deviations from grammar (as specified in XSD) are caught at the time of generation
 
 ## Dependencies
-* [Customised date](https://github.com/Tekenlight/date)
-* [Customised lbc-101](https://github.com/Tekenlight/lbc-101)
-* [Customised libxml2](https://github.com/Tekenlight/libxml2)
-* [luaposix](https://github.com/Tekenlight/luaposix)
-* [Penlight](https://github.com/Tekenlight/Penlight)
-* [lua-cjson](https://github.com/Tekenlight/lua-cjson)
+* [Customised date](https://github.com/Tekenlight/date): Lua Date and Time module for Lua 5.x.
+* [Customised lbc-101](https://github.com/Tekenlight/lbc-101); This is an arbitrary precision library for Lua
+* [Customised libxml2](https://github.com/Tekenlight/libxml2); Libxml2 is the XML C parser and toolkit developed for the Gnome project (but usable outside of the Gnome platform)
+* [luaposix](https://github.com/Tekenlight/luaposix); This is a POSIX binding for Lua 5.1, 5.2, 5.3 and 5.4;
+* [Penlight](https://github.com/Tekenlight/Penlight): Penlight brings together a set of generally useful pure Lua modules, focusing on input data handling (such as reading configuration files), functional programming (such as map, reduce, placeholder expressions, etc)
+* [lua-cjson](https://github.com/Tekenlight/lua-cjson): The Lua CJSON module provides JSON support for Lua.
 
 
 [overview]: doc/images/evlua_overview.png "Overview"
