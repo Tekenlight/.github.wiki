@@ -11,6 +11,9 @@ Designed to be an open source, cross platform lua runtime environment for constr
 #### Inspired by
 Node.js, golang
 
+
+![alt text][overview]
+
 ## Modules
 ### evpoco
 [Platform for runnning of lua code in asynchronous and event driven manner](https://github.com/Tekenlight/evpoco/wiki)
@@ -18,23 +21,19 @@ Node.js, golang
 [Framework which provides a layer of stubs and utilities to facilitate classes implimented in lua be exposed as REST API ](https://github.com/Tekenlight/service_utils/wiki)
 ### efio
 [Event driven file io, sync artifacts and lockfree datastructures](https://github.com/Tekenlight/efio/wiki)
-### Customized luaffifb
+### Customised luaffifb
 [Framework for calling C function and manipulating C types from lua](https://github.com/Tekenlight/luaffifb/wiki)
 ### lua_schema
 [XSD schema processor for lua](https://github.com/Tekenlight/lua_schema/wiki)
 
 ## Dependencies
-#### Customized libxml2
-#### Customized http-parser
-#### Customized libev
-#### Customized date
-#### Customized hiredis
-#### Customized lbc-101
-#### Customized lua-5.3.5
-#### Customized hiredis
-#### luaposix
-#### Penlight
-#### cjson-lua
+* [Customised date](https://github.com/Tekenlight/date)
+* [Customised lbc-101](https://github.com/Tekenlight/lbc-101)
+* [Customised libxml2](https://github.com/Tekenlight/libxml2)
+* [luaposix](https://github.com/Tekenlight/luaposix)
+* [Penlight](https://github.com/Tekenlight/Penlight)
+* [lua-cjson](https://github.com/Tekenlight/lua-cjson)
 
 
+[overview]: doc/images/evlua_overview.png "Overview"
 
