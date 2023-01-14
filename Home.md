@@ -16,15 +16,15 @@ Node.js, golang
 
 ## Modules
 ### evpoco
-[Platform for runnning of lua code in asynchronous and event driven manner](https://github.com/Tekenlight/evpoco/wiki)
+[Platform for runnning of lua code in asynchronous and event driven manner](https://github.com/Tekenlight/evpoco)
 ### service_utils
-[Framework which provides a layer of stubs and utilities to facilitate classes implimented in lua be exposed as REST API ](https://github.com/Tekenlight/service_utils/wiki)
+[Framework which provides a layer of stubs and utilities to facilitate classes implimented in lua be exposed as REST API ](https://github.com/Tekenlight/service_utils)
 ### efio
-[Event driven file io, sync artifacts and lockfree datastructures](https://github.com/Tekenlight/efio/wiki)
+[Event driven file io, sync artifacts and lockfree datastructures](https://github.com/Tekenlight/efio)
 ### Customised luaffifb
-[Framework for calling C function and manipulating C types from lua](https://github.com/Tekenlight/luaffifb/wiki)
+[Framework for calling C function and manipulating C types from lua](https://github.com/Tekenlight/luaffifb)
 ### lua_schema
-[XSD schema processor for lua](https://github.com/Tekenlight/lua_schema/wiki)
+[XSD schema processor for lua](https://github.com/Tekenlight/lua_schema)
 
 ## Dependencies
 * [Customised date](https://github.com/Tekenlight/date)
