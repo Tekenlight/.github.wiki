@@ -16,19 +16,38 @@ Node.js, golang
 
 ![alt text][overview]
 ### [service_utils](https://github.com/Tekenlight/service_utils)
-Framework which provides a layer of stubs and utilities to facilitate classes implimented in lua be exposed as REST API
+Framework which provides a layer of stubs and utilities to facilitate classes implimented in lua be exposed as REST API.
+It is a lua library, takes care of marshalling/unmarshalling database connection management, authorization, before the controlled is passed on to the application lua classes.
+
+It also provides utility classes like SMTP, HTTP, JWT, ORM among  others for implementation of those features in lua applications.
 
 ### [evpoco](https://github.com/Tekenlight/evpoco)
 Platform for runnning of lua code in asynchronous and event driven manner
 
+This is the underlying CORE of the evlua framework. It is a multi-threaded C platform that manages TCP sockets, TLS encryptio/decryption event handling among other things.
+
 ### [efio](https://github.com/Tekenlight/efio)
-Event driven file io, sync artifacts and lockfree datastructures
+A library written in C/C++, to facilitate access capabilities to evpoco.
+* Event driven file io
+* sync artifacts
+* lockfree datastructures
+* Thread pool
+* Generic utilities
 
 ### [Customised luaffifb](https://github.com/Tekenlight/luaffifb)
 Framework for calling C function and manipulating C types from lua
 
+Allows calling external C functions and using C data structures from pure Lua code.
+
+The FFI library largely obviates the need to write tedious manual Lua/C bindings in C. No need to learn a separate binding language — it parses plain C declarations.
+
 ### [lua_schema](https://github.com/Tekenlight/lua_schema)
-XSD schema processor for lua
+XSD schema processor for lua, the library has the following capabilities
+* Command line utility for parsing of XSD files and compilation of XSD grammar to lua
+* Lua class for parsing of XML / JSON data and generation of corresponding lua objects.
+  Any deviations from grammar (as specified in XSD) are caught at the time of parsing
+* Lua class for generation of XML / JSON data from lua tables
+  Any deviations from grammar (as specified in XSD) are caught at the time of generation
 
 ## Dependencies
 * [Customised date](https://github.com/Tekenlight/date)
