@@ -12,9 +12,9 @@ Designed to be an open source, cross platform lua runtime environment for constr
 Node.js, golang
 
 
-![alt text][overview]
-
 ## Modules
+
+![alt text][overview]
 ### evpoco
 [Platform for runnning of lua code in asynchronous and event driven manner](https://github.com/Tekenlight/evpoco)
 ### service_utils
