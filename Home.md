@@ -28,7 +28,7 @@ A library written in C/C++, to facilitate access capabilities to evpoco.
 * Thread pool
 * Generic utilities
 
-### [lua_schema](https://github.com/Tekenlight/lua_schema)
+### [lua\_schema](https://github.com/Tekenlight/lua_schema)
 XSD schema processor for lua, the library has the following capabilities
 * Command line utility for parsing of XSD files and compilation of XSD grammar to lua
 * Lua class for parsing of XML / JSON data and generation of corresponding lua objects.
@@ -43,7 +43,7 @@ Allows calling external C functions and using C data structures from pure Lua co
 
 The FFI library largely obviates the need to write tedious manual Lua/C bindings in C. No need to learn a separate binding language — it parses plain C declarations.
 
-### [service_utils](https://github.com/Tekenlight/service_utils)
+### [service\_utils](https://github.com/Tekenlight/service_utils)
 Framework which provides a layer of stubs and utilities to facilitate classes implimented in lua be exposed as REST API.
 It is a lua library, takes care of marshalling/unmarshalling database connection management, authorization, before the controlled is passed on to the application lua classes.
 
@@ -56,6 +56,16 @@ It also provides utility classes like SMTP, HTTP, JWT, ORM among  others for imp
 * [luaposix](https://github.com/Tekenlight/luaposix); This is a POSIX binding for Lua 5.1, 5.2, 5.3 and 5.4;
 * [Penlight](https://github.com/Tekenlight/Penlight): Penlight brings together a set of generally useful pure Lua modules, focusing on input data handling (such as reading configuration files), functional programming (such as map, reduce, placeholder expressions, etc)
 * [lua-cjson](https://github.com/Tekenlight/lua-cjson): The Lua CJSON module provides JSON support for Lua.
+
+## Roadmap
+* Code refactor
+	* Refactor HTTP client (service\_utils)
+	* Refactor REST/controller (service\_utils)
+* Support for HTTP connections via proxy server
+* Mysql client library
+* Constraints in table specs (ORM)
+* Caching of data in TAO
+
 
 
 [overview]: doc/images/evlua_overview.png "Overview"
