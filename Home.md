@@ -61,6 +61,8 @@ It also provides utility classes like SMTP, HTTP, JWT, ORM among  others for imp
 * Code refactor
 	* Refactor HTTP client (service\_utils)
 	* Refactor REST/controller (service\_utils)
+	* Refactor evluaserver and evlua
+	* Refactor evpoco
 * Support for HTTP connections via proxy server
 * Mysql client library
 * Constraints in table specs (ORM)
