@@ -67,6 +67,7 @@ It also provides utility classes like SMTP, HTTP, JWT, ORM among  others for imp
 * Mysql client library
 * Constraints in table specs (ORM)
 * Caching of data in TAO
+* Support for HTTP2
 
 
 
