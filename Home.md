@@ -65,10 +65,14 @@ It also provides utility classes like SMTP, HTTP, JWT, ORM among  others for imp
 	* Refactor evpoco
 * Support for HTTP connections via proxy server
 * Mysql client library
+* MongoDB client library
+* SQLite client library
 * Constraints in table specs (ORM)
 * Caching of data in TAO
 * Support for HTTP2
-
+* Build and deploy of various packages along with their dependencies
+* Packaging of various modules to facilitate easy distribution and deployment.
+* Distribution of evlua for download and usage
 
 
 [overview]: doc/images/evlua_overview.png "Overview"
