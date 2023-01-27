@@ -71,6 +71,11 @@ It also provides utility classes like SMTP, HTTP, JWT, ORM among  others for imp
 * Caching of data in TAO
 * Support for HTTP2
 * Build and deploy of various packages along with their dependencies
+	* Merge dependent libraries to a 2 major ones, evpoco and service\_utils
+	* evpoco: Meger libev, lua, efio, resdis-client and http-parser within evpoco
+	* lua\_schema: Merge necessary parts of efio, libxml2 into the same library
+	* service\_utils: Merge lua-uri within the library
+	* Installation of service\_utils should install evpoco as well
 * Packaging of various modules to facilitate easy distribution and deployment.
 * Distribution of evlua for download and usage
 
